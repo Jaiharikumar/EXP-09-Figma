@@ -1,34 +1,86 @@
 # Ex09 Event Registration Web Application
-# Date:
-# AIM:
-To design, develop and deploy a web application for event registration.
 
-# DESIGN STEPS:
-## Step 1:
-Create a new frame.
+## Date:
 
-## Step 2:
-Select any one preset size of your choice.
+## AIM:
 
-## Step 3:
-Select the shapes you need.
+To design, develop and deploy a web application for event registration using Figma.
 
-## Step 4:
-Import images as needed.
+## DESIGN STEPS:
 
-## Step 5:
-Create pages based on your need and link them.
+### Step 1:
+Create a new frame in Figma.
 
-## Step 6:
-Validate the HTML and CSS code.
+### Step 2:
+Select a suitable desktop frame size.
 
-## Step 6:
-Publish the website in the given URL.
+### Step 3:
+Design the interface using appropriate shapes and components.
 
-# DESIGN TOOL:
+### Step 4:
+Import images and other design elements as needed.
+
+### Step 5:
+Create the required pages and connect them using prototype interactions.
+
+### Step 6:
+Develop the web application using HTML, CSS and JavaScript.
+
+### Step 7:
+Validate and test the web application.
+
+### Step 8:
+Publish the website using GitHub Pages.
+
+## DESIGN TOOL:
+
 Figma
 
-# CODE:
-# OUTPUT:
-# RESULT:
+## DEVELOPMENT PLATFORM:
+
+Visual Studio Code
+
+## PROJECT REQUIREMENTS:
+
+- Event information
+- Event selection
+- Student registration form
+- Input validation
+- Registration confirmation
+- Responsive user interface
+
+## PROGRAM:
+
+**Name:** JAIHARIKUMAR S
+
+**Register Number:** 26013148
+
+**Project Name:** EventHub
+
+### SOURCE CODE:
+
+- [HTML Program](index.html)
+- [CSS Program](style.css)
+- [JavaScript Program](script.js)
+
+## OUTPUT:
+
+### HOME PAGE
+
+![Home Page](output/home.png)
+
+### REGISTRATION PAGE
+
+![Registration Page](output/registration.png)
+
+### REGISTRATION CONFIRMATION
+
+![Registration Confirmation](output/success.png)
+
+## LIVE WEBSITE:
+
+[EventHub - Event Registration](https://jaiharikumar.github.io/EXP-09-Figma/)
+
+## RESULT:
+
 The program to design, develop and deploy a web application for event registration is completed successfully.
